@@ -1,5 +1,4 @@
 
-
 from langchain_community.llms import Ollama
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 from reportlab.lib.pagesizes import A4

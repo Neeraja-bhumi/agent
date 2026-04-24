@@ -1,5 +1,4 @@
 
-
 from langchain_ollama import ChatOllama
 from langchain_community.tools.tavily_search import TavilySearchResults  # Still works
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
